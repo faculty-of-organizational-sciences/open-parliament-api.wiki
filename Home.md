@@ -1,11 +1,20 @@
 #Open parliament API wiki
 
+[Project website](http://147.91.128.71:9090/parlament)  
+
 ##Table of contents
  - [Overview](##Overview)
  - [Installation](##Installation)
      - [Prerequisites](###Prerequisites)
      - [Downloading the data](###Downloading the data)
      - [Starting the project](###Starting the project)
+     - [Elasticsearch configuration](###Elasticsearch configuration)
+         - [Indexing](####Indexing)
+ - [API documentation](##API documentation)
+ - [How to contribute](##How to contribute)
+     - [Issues](###Issues)
+     - [Patches](###Patches)
+ - [Licence](##Licence)
 
 ##Overview
 
@@ -26,13 +35,14 @@ To be able to use this project, you will need to have installed:
  - [MySQL](https://www.mysql.com/)
  - [Elasticsearch](https://www.elastic.co/products/elasticsearch)
  
-You should have basic knowledge ff Java programming language, REST technology, Relational databases.
+You should have basic knowledge of Java programming language, REST technology, Relational databases.
 
 ###Downloading the data
 
 You can download MySQL database HERE. It is a large database (over 400MB). Please, import this database, set your username and password.
 
-For example, you can use [WAMP server](http://www.wampserver.com/en/).
+For example, you can use [WAMP server](http://www.wampserver.com/en/)
+
 [How to import database into WAMP server](http://stackoverflow.com/questions/26310424/importing-sql-file-into-a-database-using-wamp)
 
 ###Downloading the project
@@ -53,7 +63,8 @@ Jetty server is configured in project's `pom.xml` file.
 
 > You can use any other Java application server.
 
-First starting of this project WILL FAIL. In this step, folder `.parlimanet` and `config.json` file in it are created at OPEN_PARLIAMENT location (if it's defined) or User home location.
+First starting of this project WILL FAIL. In this step, folder `.parlimanet` and `config.json` file in it are created at OPEN_PARLIAMENT location (if it's defined) or User home location. 
+Default template of config.json file is located at `src/main/resources/config/`.
 
 In created config.json file you should insert:
 
@@ -68,4 +79,32 @@ Elastic configuration can be as it is.
 
 Next time you start the project, previously created `config.json` file will be used as the configuration file for this project.
 
+###Elasticsearch configuration
 
+####Indexing
+
+##API documentation
+
+You can find detailed API documentation [HERE](http://147.91.128.71:9090/parlament/docs.html).
+
+##How to contribute
+
+For questions, suggestions and support, please contact Nikola at `nikola.milikic@fon.bg.ac.rs`.
+
+###Issues
+
+Report issues and suggest features and improvements on the [GitHub issue tracker](https://github.com/faculty-of-organizational-sciences/open-parliament-api/issues). Don't ask questions on the issue tracker - the mailing list is the right place for questions.
+
+If you want to file a bug, please clone this repo and provide sufficient details to reproduce the issue. By starting fresh, with the latest code, we can ensure that the problem at hand isn't already fixed.
+
+###Patches
+
+Patches in any form are always welcome!
+
+Best way to contribute to this project is to make a [GitHub pull request](https://help.github.com/articles/creating-a-pull-request/).
+
+**Before submitting a patch or a pull request make sure that you are using the latest code.**
+
+##Licence
+
+The API and the data it provides access to are licenced under the [Creative Commons (BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) that allows anyone to copy and redistribute the data in any format and transform and build upon the data for any purpose, even commercially!
