@@ -3,18 +3,18 @@
 [Project website](http://147.91.128.71:9090/parlament)  
 
 ##Table of contents
- - [Overview](##Overview)
- - [Installation](##Installation)
-     - [Prerequisites](###Prerequisites)
-     - [Downloading the data](###Downloading the data)
-     - [Starting the project](###Starting the project)
-     - [Elasticsearch configuration](###Elasticsearch configuration)
-         - [Indexing](####Indexing)
- - [API documentation](##API documentation)
- - [How to contribute](##How to contribute)
-     - [Issues](###Issues)
-     - [Patches](###Patches)
- - [Licence](##Licence)
+ - [Overview](#Overview)
+ - [Installation](#Installation)
+     - [Prerequisites](#Prerequisites)
+     - [Downloading the data](#Downloading the data)
+     - [Starting the project](#Starting the project)
+     - [Elasticsearch configuration](#Elasticsearch configuration)
+         - [Indexing](#Indexing)
+ - [API documentation](#API documentation)
+ - [How to contribute](#How to contribute)
+     - [Issues](#Issues)
+     - [Patches](#Patches)
+ - [Licence](#Licence)
 
 ##Overview
 
