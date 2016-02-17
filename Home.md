@@ -81,6 +81,8 @@ Next time you start the project, previously created `config.json` file will be u
 
 ###Elasticsearch configuration
 
+First follow this [link](https://www.elastic.co/downloads/elasticsearch) and download elasticsearch. Our version is 2.1.0. and you must use this version with our project. Follow installation steps and run elastic.bat on your machine.
+
 ####Indexing
 
 ##API documentation
