@@ -83,7 +83,11 @@ Next time you start the project, previously created `config.json` file will be u
 
 First follow this [link](https://www.elastic.co/downloads/elasticsearch) and download elasticsearch. Our version is 2.1.0. and you must use this version with our project. Follow installation steps and run elastic.bat on your machine.
 
+Check config file, using elastic should be TRUE.
+
 ####Indexing
+
+Run indexing.bat to index whole database in elasticsearch cluster. When we run file, program first deletes everything indexed, and then run methods for indexing database. When you indexed records from database you are able to search them using elastic.If you want to research about elastic, you shold start from [elasticsearch start guide](https://www.elastic.co/guide/index.html).
 
 ##API documentation
 
