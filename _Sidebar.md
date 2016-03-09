@@ -1,0 +1,13 @@
+##Table of contents
+ - [Overview](#overview)
+ - [Installation](#installation)
+     - [Prerequisites](#prerequisites)
+     - [Downloading the data](#downloading-the-data)
+     - [Starting the project](#starting-the-project)
+     - [Elasticsearch configuration](#elasticsearch-configuration)
+         - [Indexing](#indexing)
+ - [API documentation](#api-documentation)
+ - [How to contribute](#how-to-contribute)
+     - [Issues](#issues)
+     - [Patches](#patches)
+ - [Licence](#licence)
