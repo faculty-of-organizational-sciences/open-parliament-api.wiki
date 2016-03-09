@@ -2,20 +2,6 @@
 
 [Project website](http://147.91.128.71:9090/parlament)  
 
-##Table of contents
- - [Overview](#overview)
- - [Installation](#installation)
-     - [Prerequisites](#prerequisites)
-     - [Downloading the data](#downloading-the-data)
-     - [Starting the project](#starting-the-project)
-     - [Elasticsearch configuration](#elasticsearch-configuration)
-         - [Indexing](#indexing)
- - [API documentation](#api-documentation)
- - [How to contribute](#how-to-contribute)
-     - [Issues](#issues)
-     - [Patches](#patches)
- - [Licence](#licence)
-
 ##Overview
 
 **Open Parliament Data** is a project aiming at opening to the public data from the Parliament of the Republic of Serbia about its members, political parties, sessions and speeches.
