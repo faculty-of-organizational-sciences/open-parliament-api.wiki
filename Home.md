@@ -67,13 +67,14 @@ Next time you start the project, previously created `config.json` file will be u
 
 ###Elasticsearch configuration
 
-First follow this [link](https://www.elastic.co/downloads/elasticsearch) and download elasticsearch. Our version is 2.1.0. and you must use this version with our project. Follow installation steps and run elastic.bat on your machine.
+First follow this [link](https://www.elastic.co/downloads/elasticsearch) and download elasticsearch. Our version is 2.1.0. and you must use this version with our project. Follow installation steps and run elastic on your machine.
 
 Check config file, using elastic should be TRUE.
 
 ####Indexing
 
-Elasticsearch is used for faster searching of data by using indexes.Set up config file: indexDataOnStartup: true and run project to index whole database in elasticsearch cluster. When we run project, program first try to delete indexes if they exist in cluster, and then start to index all data. In this project we set up indexing speech, member, session and party data: first we put data in List from database and then we put data that we want to index in JSON format (in Elasticsearch there is a several ways for putting data in JSON format, and we used XContentBuilder from org.elasticsearch.common.xcontent.XContentBuilder package). When you indexed records from database you are able to search them using elastic. Elasticseach is independent and you can use url of elastic: localhost:9200/index_name/index_type/type_id or you can install elasticsearch plugins (for example: ElasticHQ ) for getting indexed data. If you want to research about elastic, you should start from [elasticsearch start guide](https://www.elastic.co/guide/index.html).
+Elasticsearch is used for faster searching of data by using indexes.
+Set up config file: indexDataOnStartup: true and run project to index whole database in elasticsearch cluster. When we run project, program first try to delete indexes if they exist in cluster, and then start to index all data. In this project we set up indexing speech, member, session and party data: first we put data in List from database and then we put data that we want to index in JSON format (in Elasticsearch there is a several ways for putting data in JSON format, and we used XContentBuilder from org.elasticsearch.common.xcontent.XContentBuilder package). When you indexed records from database you are able to search them using elastic. Elasticseach is independent and you can use url of elastic: localhost:9200/index_name/index_type/type_id or you can install elasticsearch plugins (for example: ElasticHQ ) for getting indexed data. If you want to research about elastic, you should start from [elasticsearch start guide](https://www.elastic.co/guide/index.html).
 
 ##API documentation
 
